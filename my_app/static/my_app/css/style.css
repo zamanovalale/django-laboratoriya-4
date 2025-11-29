@@ -1,0 +1,177 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px;
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+}
+
+nav ul li a:hover {
+  color: #ff4d4d;
+}
+
+.social i {
+  font-size: 25px;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* Bölmə */
+.categories-section {
+    padding: 40px 20px;
+    background-color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+/* Başlıq və düymə */
+.categories-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.categories-header h2 {
+    font-size: 28px;
+    color: #333;
+}
+
+.view-all-btn {
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff5722;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.view-all-btn:hover {
+    background-color: #e64a19;
+}
+
+/* Kateqoriyalar siyahısı */
+.categories-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: left;
+}
+
+/* Hər bir kateqoriya elementi */
+.category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 180px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.category-item img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.category-item p {
+    font-size: 16px;
+    color: #555;
+    margin: 0;
+}
+
+.category-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Mobil uyğunluq */
+@media (max-width: 600px) {
+    .categories-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .categories-list {
+        justify-content: flex-start;
+    }
+}
+.main-header {
+    display: flex;
+    flex-direction: column; /* alt-alta düzür */
+    gap: 30px; /* sol və sağ tərəf arasında məsafə */
+}
+
+.recipes-section {
+    text-align: center; /* mərkəzə gətirir */
+    margin: 40px 0;
+}
+
+.recipes-img {
+    width: 70%;       /* ekranın 70%-ni tutur */
+    max-width: 500px; /* maksimum ölçü */
+    height: auto;     /* nisbəti saxlayır */
+    border-radius: 15px; /* istəsən künclər yumru ola bilər */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.recipes-gallery {
+    display: flex;
+    flex-wrap: wrap;       /* kiçik ekranlarda alt-alta düşsün */
+    justify-content: center;
+    gap: 20px;             /* şəkillər arasında məsafə */
+    margin: 40px 0;
+}
+
+.recipe-item {
+    width: 400px;          /* hər bir şəkilin ölçüsü */
+    height: 434px;
+    background-size: cover; /* şəkil konteyneri doldursun */
+    background-position: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.recipe-item:hover {
+    transform: scale(1.05); /* hover effekti */
+}
+
+.recipe-card-single {
+    width: 100%;
+    max-width: 1040px;       /* maksimum genişlik */
+    margin: 60px auto;      /* mərkəzə gətirir */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.recipe-card-single img {
+    width: 100%;
+    height: auto;          /* nisbəti saxlayır */
+    display: block;
+    object-fit: cover;
+}
